@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- 
+        ARCHIVO: index.html
+        PROYECTO: Sitio Web Institucional - U.E.N. Santa Rosalía
+        DESCRIPCIÓN: Punto de entrada principal y estructura semántica del sitio web.
+        VERSIÓN: 1.0.0
+        AUTORES: Luis Enrique Melendez Montilla, Anghelo Ramirez
+        FECHA ACTUALIZACIÓN: 09/04/2026
+    -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Metaetiquetas SEO para mejorar posicionamiento en buscadores -->
+    <meta name="description"
+        content="Academia Cambiar - Transformando el futuro a través de una educación de excelencia, innovación y valores.">
+    <meta name="keywords" content="escuela, educación, bachillerato, primaria, secundaria, academia, inscripciones">
+    <meta name="author" content="Unidad Educativa Nacional Santa Rosalia">
+    <meta name="robots" content="index, follow">
+
+    <!-- Título de la página que aparece en las pestañas del navegador -->
+    <title>Unidad Educativa Nacional Santa Rosalia | Excelencia Educativa Innovadora</title>
+
+    <!-- Favicon - Icono que aparece en la pestaña del navegador -->
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+    <!-- Google Fonts - Tipografías modernas y profesionales -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome - Iconos vectoriales para mejorar la UX -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS - Estilos propios del proyecto -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- 
+        BARRA DE NAVEGACIÓN PRINCIPAL
+        Funcionalidad: Menú de navegación fijo en la parte superior
+        Características: 
+        - Logo de la institución con icono de graduación
+        - Enlaces a secciones principales del sitio
+        - Botón de cambio de tema (modo oscuro/claro)
+        - Botón de menú móvil para dispositivos pequeños
+        - Efecto sticky al hacer scroll
+    -->
+    <nav class="navbar" id="main-nav">
+        <a href="#" class="logo">
+            <div class="logo-img-wrapper"
+                style="background: var(--surface); padding: 8px; border-radius: 10px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-sm);">
+                <img src="assets/images/logo.png" alt=""
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                    style="height: 32px; width: auto; border-radius: 4px;">
+                <i class="fas fa-graduation-cap" style="display: none; font-size: 1.5rem; color: var(--primary);"></i>
+            </div>
+            <div class="logo-text">
+                <span>Unidad Educativa Nacional</span>
+                <span>Santa Rosalia</span>
+            </div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#inicio" class="nav-link">Inicio</a></li>
+            <li><a href="#historia" class="nav-link">Reseña Historica</a></li>
+            <li><a href="#mision_vision" class="nav-link">Misión y Visión</a></li>
+            <li><a href="#valores" class="nav-link">Enseñanzas</a></li>
+            <li><a href="#programas" class="nav-link">Niveles</a></li>
+            <li><a href="#inscripciones" class="nav-link">Inscripciones</a></li>
+            <li class="mobile-only" style="display: none; margin-top: 1rem;">
+                <a href="#contacto" class="btn-primary" style="padding: 0.8rem 2rem;">Pre-inscripción</a>
+            </li>
+        </ul>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar Tema">
+                <i class="fas fa-moon"></i>
+            </button>
+            <a href="#contacto" class="btn-cta-nav">Pre-inscripción</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir Menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 
+        SECCIÓN HERO (PORTADA)
+        Funcionalidad: Sección principal de impacto visual
+        Características:
+        - Imagen de fondo representativa de Venezuela
+        - Mensaje principal de la institución
+        - Botones de llamado a la acción
+        - Efecto de desvanecimiento al cargar (reveal)
+        - Responsive design para todos los dispositivos
+    -->
+    <header id="inicio" class="hero">
+        <div class="hero-content reveal">
+            <div class="badge-wrapper" style="margin-bottom: 2rem;">
+                <h1></h1>
+                <span class="section-tag2">Educación con Propósito Nacional e Inclusivo</span>
+            </div>
+            <h1>Educación de Calidad para <span>Todos</span></h1>
+            <p>Desde primaria hasta secundaria, incluyendo programas especializados para personas con discapacidades.
+            </p>
+            <div class="hero-btns">
+                <a href="#historia" class="btn-primary">
+                    <i class="fas fa-history"></i>
+                    Reseña Historica
+                </a>
+                <a href="#mision_vision" class="btn-curriculum">
+                    <i class="fas fa-graduation-cap"></i>
+                    Misión y Visión
+                </a>
+                <a href="#valores" class="btn-curriculum">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    Nuestras Enseñanzas
+                </a>
+                <a href="#programas" class="btn-academic-levels">
+                    <i class="fas fa-layer-group"></i>
+                    Niveles de Aprendizaje
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 
+        SECCIÓN DE HISTORIA
+        Funcionalidad: Mostrar la Reseña Historica
+        Características:
+        - Cuatro tarjetas con iconos representativos de cada valor
+        - Texto explicativo de cada principio educativo
+        - Efectos hover para interacción del usuario
+        - Diseño en cuadrícula responsive
+    -->
+    <section id="historia" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Reseña Historica</h2>
+            </div>
+
+            <div class="grid-features">
+                <!-- Feature 1 -->
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-school"></i></div>
+                    <h3>Origen y Fundación (1983 - 1984)</h3>
+                    <p>
+                        La institución nació en 1983 por iniciativa de la junta de vecinos, liderada por el Sr. Isidoro
+                        Torrealba, ante la falta de una escuela en el sector Santa Rosalía (Oeste de Barquisimeto). Con
+                        esfuerzo comunitario, se construyeron las primeras dos aulas. En 1984, se formaliza el inicio
+                        escolar con las docentes fundadoras Mayra Palma y Mildred de Oirdobro.
+                    </p>
+                </article>
+                <!-- Feature 2 -->
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-building"></i></div>
+                    <h3>Crecimiento y Consolidación (1990 - 2003)</h3>
+                    <p> Década de los 90: La infraestructura creció a 7 aulas, baños y parque infantil. Se incorporó
+                        personal especialista, administrativo y obrero. En 1999, se marca un hito con la creación del
+                        nivel de Secundaria.
+
+                        Logros Iniciales (2001-2003): En 2001 egresa la primera promoción de 9no grado. Para 2003, la
+                        planta física se consolida con biblioteca, oficinas administrativas y el comedor escolar.
+                    </p>
+                </article>
+                <!-- Feature 3 -->
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-university"></i></div>
+                    <h3>Expansión y Alianzas (2004 - 2012)</h3>
+                    <p> Durante este periodo, la matrícula y el personal docente aumentaron significativamente para
+                        cubrir los tres subsistemas (Inicial, Primaria y Media).
+
+                        Apoyo Privado: En 2010 y 2011, gracias a la empresa "La Santísima Trinidad", se construyó la
+                        cerca perimetral y el laboratorio de química.
+
+                        Inclusión: En 2012 se crea el "Aula Integrada" con especialistas en dificultades del
+                        aprendizaje.
+                    </p>
+                </article>
+                <!-- Feature 4 -->
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-virus"></i></div>
+                    <h3>Desafíos y Evolución Reciente (2013 - 2022)</h3>
+                    <p> Infraestructura: A través del Consejo Comunal y autogestión de representantes, se añadieron
+                        nuevas aulas, superando retos económicos y de seguridad.
+
+                        Pandemia COVID-19: Entre 2020 y 2021, la institución mantuvo la educación a distancia y
+                        semipresencial, adaptándose a la crisis global y retornando a la presencialidad total en 2022.
+                    </p>
+                </article>
+                <!-- Feature 5 -->
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-award"></i></div>
+                    <h3>Actualidad (2024 - 2026)</h3>
+                    <p> A partir del año 2026, la institución alcanza el rango de Complejo Educativo, atendiendo a una
+                        vasta población estudiantil con una estructura directiva robusta:
+
+                        Director (e): Prof. Machys Colmenárez.
+
+                        Cuerpo Directivo de Primaria: Liderado por las profesoras Mildred Valera (Admin.), Johanna
+                        Arrieche (Académica) y Meilyn Zerpa (UPE).
+
+                        Cuerpo Directivo de Media General: Liderado por la Prof. Kemberlyn Briceño (Subdirectora
+                        General) y un equipo de coordinadores de control de estudio, evaluación y planificación.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+        SECCIÓN MISIÓN Y VISIÓN
+        Funcionalidad: Presentar los principios y objetivos de la institución
+        Características:
+        - Dos tarjetas con iconos representativos
+        - Texto descriptivo de la misión y visión institucional
+        - Efectos de animación reveal para mejor experiencia de usuario
+        - Diseño responsive en cuadrícula
+    -->
+    <section id="mision_vision" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Misión y Visión</h2>
+            </div>
+
+            <div class="grid-features">
+                <!-- Feature 1 -->
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+                    <h3>Misión</h3>
+                    <p>Brindar un alto nivel de calidad educativa con el fin de lograr en los niños, niñas y
+                        adolescentes un desarrollo integral que les permitirá desenvolverse en el campo personal,
+                        familiar y de trabajo; así como también en la sociedad, con un personal dispuesto a impartir
+                        conocimientos, inculcar principios y valores tales como: Respeto, Responsabilidad, Solidaridad y
+                        Equidad
+                    </p>
+                </article>
+
+                <!-- Feature 2 -->
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-eye"></i></div>
+                    <h3>Visión</h3>
+                    <p>Formar niños, niñas y adolescentes para el futuro próspero, digno y con deseos de superación en
+                        todas las etapas de su vida, que le permita desenvolverse en su entorno con un alto nivel
+                        educativo, basado en valores y principios sólidos que garanticen un máximo bienestar personal y
+                        social
+                        La convivencia escolar debe ser administrada de forma acorde con los derechos, garantías y
+                        deberes de los niños, niñas y adolescentes.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+        SECCIÓN VALORES EDUCATIVOS
+        Funcionalidad: Mostrar los principios fundamentales de la institución
+        Características:
+        - Cuatro tarjetas con iconos representativos de cada valor
+        - Texto explicativo de cada principio educativo
+        - Efectos hover para interacción del usuario
+        - Diseño en cuadrícula responsive
+    -->
+    <section id="valores" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Educación Diseñada para el Mañana</h2>
+            </div>
+
+            <div class="grid-features">
+                <!-- Feature 1 -->
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Excelencia Educativa</h3>
+                    <p>Brindamos una educación de calidad basada en el currículo nacional, preparando a nuestros
+                        estudiantes
+                        para los retos académicos y profesionales.
+                    </p>
+                </article>
+
+                <!-- Feature 2 -->
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-flag"></i></div>
+                    <h3>Identidad Nacional</h3>
+                    <p>Fomentamos el amor por nuestras raíces y la cultura venezolana, fortaleciendo el sentido de
+                        pertenencia y los valores patrios.</p>
+                </article>
+
+                <!-- Feature 3 -->
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-people-group"></i></div>
+                    <h3>Escuela y Comunidad</h3>
+                    <p>Integramos activamente a las familias y al entorno local en el proceso educativo para un
+                        desarrollo
+                        integral y colaborativo.</p>
+                </article>
+
+                <!-- Feature 4 -->
+                <article class="feature-card reveal">
+                    <div class="feature-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3>Formación en Valores</h3>
+                    <p>Priorizamos el respeto, la solidaridad y la ética, formando ciudadanos comprometidos con el
+                        bienestar
+                        de su comunidad y el país.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+        SECCIÓN NIVELES ACADÉMICOS
+        Funcionalidad: Presentar los diferentes niveles educativos ofrecidos
+        Características:
+        - Tres tarjetas representando cada nivel educativo
+        - Cada tarjeta tiene un borde de color diferente para identificación
+        - Texto descriptivo de cada nivel
+        - Botón de "Ver Más" para cada nivel
+        - Efectos hover y animaciones reveal
+    -->
+    <section id="programas" class="section academic-levels">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Oferta Educativa</span>
+                <h2>Niveles de Aprendizaje</h2>
+            </div>
+
+            <div class="grid-features">
+                <!-- Primaria -->
+                <article class="feature-card reveal level-card-1">
+                    <div class="feature-icon"><i class="fas fa-pencil-alt"></i></div>
+                    <h3>Educación Primaria</h3>
+                    <p>Nuestra etapa inicial enfocada en el desarrollo cognitivo, emocional y social de los niños,
+                        formando
+                        bases sólidas.</p>
+                    <a href="#" class="btn-text">Ver Más <i class="fas fa-arrow-right"></i></a>
+                </article>
+
+                <!-- Media General -->
+                <article class="feature-card reveal level-card-2">
+                    <div class="feature-icon"><i class="fas fa-book-reader"></i></div>
+                    <h3>Media General</h3>
+                    <p>Preparación integral y diversificada orientada a la excelencia académica y profesional de los
+                        jóvenes.</p>
+                    <a href="#" class="btn-text">Ver Más <i class="fas fa-arrow-right"></i></a>
+                </article>
+
+                <!-- Educación Inclusiva -->
+                <article class="feature-card reveal level-card-3">
+                    <div class="feature-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3>Educación Inclusiva</h3>
+                    <p>Programas especializados y ambientes adaptados para potenciar las habilidades de personas con
+                        discapacidades.</p>
+                    <a href="#" class="btn-text">Ver Más <i class="fas fa-arrow-right"></i></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+        FOOTER (PIE DE PÁGINA)
+        Funcionalidad: Contenido final con información de contacto e institucional
+        Características:
+        - Logo institucional
+        - Información de la institución
+        - Enlaces rápidos a secciones importantes
+        - Información de contacto (dirección, teléfono, email)
+        - Redes sociales
+        - Copyright
+        - Botón para abrir el calendario escolar
+    -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <div class="footer-logo">
+                    <div class="logo-img-wrapper"
+                        style="background: white; padding: 6px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin-bottom: 0.75rem; vertical-align: middle;">
+                        <i class="fas fa-graduation-cap" style="font-size: 1.2rem; color: var(--primary);"></i>
+                    </div>
+                    <h2>Unidad Educativa Nacional <span> Santa Rosalia</span></h2>
+                </div>
+                <p>Forjando ciudadanos con valores y compromiso social. Una institución comprometida con el futuro de
+                    nuestra juventud.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="#" id="btn-calendario">Calendario Escolar</a></li>
+                    <li><a href="#">Padres y Representantes</a></li>
+                    <li><a href="#inscripciones">Proceso de Inscripción</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contacto</h3>
+                <ul>
+                    <li><i class="fas fa-location-dot"></i>Av. Principal Sector Santa Rosalia</li>
+                    <li><i class="fas fa-phone"></i> +58 412-1234567</li>
+                    <li><i class="fas fa-envelope"></i> academia@cambiar.edu.ve</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Unidad Educativa Nacional Santa Rosalia. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 
+        MODAL CALENDARIO ESCOLAR
+        Funcionalidad: Ventana modal con calendario interactivo
+        Características:
+        - Calendario generador dinámicamente con JavaScript
+        - Navegación entre años (anterior/siguiente)
+        - Resaltado de días festivos nacionales
+        - Fondo oscurecido para enfoque en el modal
+        - Cierre con botón X o clic fuera del contenido
+    -->
+    <div id="modal-calendario" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="calendar-header-nav">
+                <button id="prev-year" class="btn-nav-cal"><i class="fas fa-chevron-left"></i></button>
+                <h2 id="current-year-display">Calendario 2026</h2>
+                <button id="next-year" class="btn-nav-cal"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <p style="text-align: center; margin-top: 1rem;">Días festivos marcados con <span
+                    style="color: var(--accent); font-weight: bold;">Terracota</span>.</p>
+
+            <div id="calendar-container" class="calendar-container">
+                <!-- El calendario se genera dinámicamente con JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
