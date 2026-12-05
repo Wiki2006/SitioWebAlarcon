@@ -1,0 +1,276 @@
+
+/* ==========================================================================
+   ESTILOS ADICIONALES — Secciones nuevas del brochure
+   Alarcón Seguridad, C.A.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   TOC LIST (Tabla de Contenido – Pág. 2)
+   -------------------------------------------------------------------------- */
+.toc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.toc-list li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-text-main);
+  padding: 0.65rem 1rem;
+  background: var(--color-primary-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  transition: var(--transition-fast);
+}
+
+.toc-list li:hover {
+  border-color: var(--color-accent);
+  transform: translateX(5px);
+}
+
+.toc-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #f26522, #e55a1b);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 800;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   NOSOTROS SECTION (Pág. 4)
+   -------------------------------------------------------------------------- */
+.nosotros-section {
+  background: linear-gradient(180deg, #060d17 0%, #0a1829 100%);
+  padding: 5.5rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+  z-index: 1;
+}
+
+.nosotros-section .section-title {
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  font-style: italic;
+  color: var(--color-white);
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   CEO SECTION (Pág. 5) & SECURITY TEAM (Pág. 8)
+   -------------------------------------------------------------------------- */
+.ceo-section {
+  background: #081220;
+  padding: 5.5rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+  position: relative;
+  z-index: 1;
+}
+
+.ceo-grid {
+  display: grid;
+  grid-template-columns: 0.65fr 1.35fr;
+  align-items: start;
+  gap: 3.5rem;
+  margin-top: 2rem;
+}
+
+.ceo-grid--reverse {
+  grid-template-columns: 1.35fr 0.65fr;
+}
+
+.ceo-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.leader-card-img {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-lg);
+  position: relative;
+}
+
+/* --------------------------------------------------------------------------
+   MV IMAGE SLOT (full-width inside Mission/Pillars)
+   -------------------------------------------------------------------------- */
+.mv-image-slot {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-md);
+}
+
+/* Fix: mv-grid for 2 cards only (Misión & Visión)
+   Override the 1fr 1fr from base + no honor-quote-card here */
+.mission-vision-section .mv-grid {
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   ADDITIONAL GRID — 2-column with images
+   -------------------------------------------------------------------------- */
+.additional-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.additional-card {
+  background: var(--color-primary-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition-normal);
+}
+
+.additional-card:hover {
+  border-color: rgba(242, 101, 34, 0.45);
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.additional-body {
+  padding: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 0.75rem;
+}
+
+.additional-icon-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.additional-icon-header i {
+  font-size: 1.8rem;
+  color: var(--color-accent);
+}
+
+.additional-card h3 {
+  font-size: 1.3rem;
+  color: var(--color-white);
+}
+
+.additional-card p {
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+/* --------------------------------------------------------------------------
+   CLOSING / GRACIAS (Pág. 11)
+   -------------------------------------------------------------------------- */
+.closing-thanks {
+  margin-top: 3rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid rgba(242, 101, 34, 0.25);
+  text-align: center;
+}
+
+.closing-thanks h2 {
+  font-size: clamp(3rem, 7vw, 6rem);
+  font-weight: 900;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #ffffff 30%, #ff9e54 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.75rem;
+}
+
+.closing-thanks p {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   SERVICES GRID — 2×2 layout
+   -------------------------------------------------------------------------- */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+/* --------------------------------------------------------------------------
+   BRAND NAME in header
+   -------------------------------------------------------------------------- */
+.brand-name {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-white);
+  letter-spacing: 0.5px;
+}
+
+/* --------------------------------------------------------------------------
+   SELECT FORM CONTROL
+   -------------------------------------------------------------------------- */
+select.form-control {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23f26522' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  padding-right: 2.5rem;
+  cursor: pointer;
+}
+
+select.form-control option {
+  background: #0d1e34;
+  color: #fff;
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE OVERRIDES
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .ceo-grid,
+  .ceo-grid--reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .ceo-grid--reverse .ceo-body {
+    order: 2;
+  }
+
+  .ceo-grid--reverse .leader-card-img {
+    order: 1;
+  }
+
+  .mission-vision-section .mv-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .additional-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .closing-thanks h2 {
+    font-size: 3rem;
+  }
+}
+

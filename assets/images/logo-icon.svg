@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="iconOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7A00" />
+      <stop offset="100%" stop-color="#E55A1B" />
+    </linearGradient>
+    <linearGradient id="iconNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0B192C" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(5, 5)">
+    <!-- Left Wing -->
+    <path d="M 45 5 L 12 80 L 34 80 L 48 45 L 56 45 L 50 30 Z" fill="url(#iconNavy)" />
+    <!-- Right Wing -->
+    <path d="M 45 5 L 56 28 L 70 65 L 88 80 L 64 80 L 53 52 L 45 34 Z" fill="url(#iconOrange)" />
+    <!-- Center Chevron -->
+    <polygon points="40,50 60,50 54,38 44,38" fill="#FFFFFF" opacity="0.95" />
+    <polygon points="28,84 72,84 76,88 24,88" fill="url(#iconOrange)" />
+  </g>
+</svg>
+

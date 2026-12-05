@@ -1,0 +1,59 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1420" />
+      <stop offset="50%" stop-color="#0f2238" />
+      <stop offset="100%" stop-color="#060c14" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7a00" />
+      <stop offset="100%" stop-color="#e55a1b" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)" />
+  <rect width="100%" height="100%" fill="url(#grid)" />
+
+  <!-- Geometric Chevron Decor -->
+  <path d="M 700 0 L 800 0 L 800 160 L 740 100 L 700 160 Z" fill="url(#accentGrad)" opacity="0.4" />
+  <path d="M 0 500 L 80 420 L 160 500 L 80 580 L 0 580 Z" fill="#1e3a8a" opacity="0.3" />
+  <circle cx="720" cy="480" r="160" fill="#ff7a00" opacity="0.03" filter="blur(40px)" />
+  <circle cx="120" cy="120" r="140" fill="#1e3a8a" opacity="0.08" filter="blur(30px)" />
+
+  <!-- Center Framing Border -->
+  <rect x="50" y="50" width="700" height="500" rx="16" fill="none" stroke="#ff7a00" stroke-width="1.5" stroke-opacity="0.3" stroke-dasharray="8 6" />
+
+  <!-- Shield / Photo Icon -->
+  <g transform="translate(360, 170)">
+    <circle cx="40" cy="40" r="45" fill="#112236" stroke="#ff7a00" stroke-width="2" />
+    <path d="M 40 20 L 58 28 L 58 45 C 58 56 49 65 40 68 C 31 65 22 56 22 45 L 22 28 Z" fill="none" stroke="#ff7a00" stroke-width="2.5" stroke-linejoin="round" />
+    <circle cx="40" cy="42" r="6" fill="#ff7a00" />
+    <path d="M 33 50 C 33 46 47 46 47 50" stroke="#ff7a00" stroke-width="2" fill="none" />
+  </g>
+
+  <!-- Text Information -->
+  <g text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="400" y="305" font-size="13" font-weight="700" fill="#ff7a00" letter-spacing="3">
+      ESPACIO PARA FOTOGRAFÍA
+    </text>
+    <text x="400" y="345" font-size="24" font-weight="800" fill="#ffffff" letter-spacing="1">
+      OMAR CAMACARO
+    </text>
+    <text x="400" y="380" font-size="16" font-weight="400" fill="#94a3b8">
+      Vice-Presidente de Operaciones
+    </text>
+
+    <!-- Tag & Dimensions -->
+    <rect x="270" y="420" width="260" height="38" rx="19" fill="#13273e" stroke="#334155" stroke-width="1" />
+    <text x="400" y="445" font-size="13" font-weight="600" fill="#38bdf8" letter-spacing="0.5">
+      Dimensiones sugeridas: 600 x 750 px
+    </text>
+    <text x="400" y="490" font-size="12" font-weight="500" fill="#64748b">
+      Nombre de archivo: vp-omar-camacaro.jpg
+    </text>
+  </g>
+</svg>
